@@ -42,7 +42,7 @@ window.SHOWROOM_CONFIG = {
     heading: "Happy with this ballpark?",
     /* {owners} is replaced with company.owners */
     body: "Send your exact specs to {owners} for a free showroom consultation — zero spam calls.",
-    submitLabel: "Send to the infinity",
+    submitLabel: "Send to the owner",
     sendingLabel: "Sending…",
     successHeading: "Received by the team",
     successBody:
